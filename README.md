@@ -1,6 +1,6 @@
 # Enzo Neault
 
-Développeur à Annecy, je construis des applications de bout en bout depuis 2022, des microservices aux apps mobiles et desktop.
+Développeur depuis 2016, je construis des applications de bout en bout : le back avec Laravel, Symfony, NestJS et FastAPI, le front avec React et Vue, le natif avec React Native et Tauri, les agents IA avec LangGraph, le déploiement sur Kubernetes.
 
 [CV et parcours](https://www.enzoneault.dev) · [LinkedIn](https://www.linkedin.com/in/enzoneault)
 
